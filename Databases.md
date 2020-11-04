@@ -1,0 +1,23 @@
+### SQL
+
+* [W3Schools](https://www.w3schools.com/sql/default.asp)
+
+### MySQL
+
+#### Miscellaneous
+
+* [Update Foreign Key Values with Select](https://stackoverflow.com/questions/1587369/mysql-update-foreign-key-with-a-value)
+
+### PostgreSQL
+
+* [Documentation](https://www.postgresql.org/docs/)
+
+#### API
+
+* [Graphile: GraphQL](https://www.graphile.org/)
+* [Hasura: GraphQL](https://hasura.io/)
+* [PostgREST: REST](http://postgrest.org/en/v7.0.0/index.html)
+
+#### Miscellaneous
+
+* [Upsert Foreign Keys](https://stackoverflow.com/questions/36038751/can-insert-on-conflict-be-used-for-foreign-key-violations)
