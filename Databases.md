@@ -7,6 +7,7 @@
 #### Miscellaneous
 
 * [Update Foreign Key Values with Select](https://stackoverflow.com/questions/1587369/mysql-update-foreign-key-with-a-value)
+* [Triggers](https://www.mysqltutorial.org/mysql-triggers.aspx/)
 
 ### PostgreSQL
 
