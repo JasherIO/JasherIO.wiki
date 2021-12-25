@@ -1,1 +1,1 @@
-Personal brain dump
+Brain dump. Links, thoughts, ideas. 
