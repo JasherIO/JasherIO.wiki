@@ -1,1 +1,0 @@
-* [Install Node.js](https://www.w3schools.com/nodejs/nodejs_raspberrypi.asp)
