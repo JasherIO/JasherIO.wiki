@@ -8,6 +8,15 @@
 
 - [NodeCG](https://github.com/nodecg/nodecg)
 
+## Kindle Notes
+
+- [clippings.io](https://www.clippings.io/)
+- [Extracting Kindle highlights](https://medium.com/@meeusdylan/extracting-kindle-highlights-1e5308fcda77)
+- [Highlights](https://github.com/tobi/highlights)
+- [How to Download Your Kindle Notes and Highlights and Export Them](https://the-digital-reader.com/2020/06/28/how-to-download-your-kindle-notes-and-highlights-and-export-them/)
+- [Kindle Highlights (Ruby)](https://github.com/speric/kindle-highlights)
+- [Notes and Highlights](https://read.amazon.com/kp/notebook)
+
 ## Raspberry Pi
 
 - [Pi-hole](https://github.com/pi-hole/pi-hole)
