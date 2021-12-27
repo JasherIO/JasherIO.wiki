@@ -4,7 +4,16 @@
 
 # Software
 
-## Rating Systems
+## To Learn
+
+### HTML Over-the-Wire
+
+- [HTMX](https://github.com/bigskysoftware/htmx)
+- [Hyperscript](https://github.com/bigskysoftware/_hyperscript)
+- [Turbo](https://github.com/hotwired/turbo)
+- [Stimulus](https://github.com/hotwired/stimulus)
+
+### Rating Systems
 
 - [Planeswalker](https://magic.wizards.com/en/articles/archive/feature/introducing-planeswalker-points-2011-09-06)
 - [Glicko](https://en.wikipedia.org/wiki/Glicko_rating_system)
@@ -12,5 +21,5 @@
 - [Bradley-Terry](https://en.wikipedia.org/wiki/Bradley%E2%80%93Terry_model)
 - [ELO](https://en.wikipedia.org/wiki/Elo_rating_system)
 - [Pairwise Comparison](https://en.wikipedia.org/wiki/Pairwise_comparison)
-
-TODO: MMR, TrueSkill
+- MMR (variations of ELO)
+- [TrueSkill](https://www.wikiwand.com/en/TrueSkill); [Microsoft](https://www.microsoft.com/en-us/research/project/trueskill-ranking-system/)
