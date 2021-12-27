@@ -32,6 +32,10 @@
 - MMR (variations of ELO)
 - [TrueSkill](https://www.wikiwand.com/en/TrueSkill); [Microsoft](https://www.microsoft.com/en-us/research/project/trueskill-ranking-system/)
 
+### Server Frameworks
+
+- [FastAPI](https://fastapi.tiangolo.com/)
+
 ## Utilities
 
 ### Styling
