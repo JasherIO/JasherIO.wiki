@@ -4,6 +4,14 @@
 
 # Software
 
+## Broadcast Graphics
+
+- [NodeCG](https://github.com/nodecg/nodecg)
+
+## Raspberry Pi
+
+- [Pi-hole](https://github.com/pi-hole/pi-hole)
+
 ## To Learn
 
 ### HTML Over-the-Wire
@@ -23,3 +31,9 @@
 - [Pairwise Comparison](https://en.wikipedia.org/wiki/Pairwise_comparison)
 - MMR (variations of ELO)
 - [TrueSkill](https://www.wikiwand.com/en/TrueSkill); [Microsoft](https://www.microsoft.com/en-us/research/project/trueskill-ranking-system/)
+
+## Utilities
+
+### Styling
+
+- [Fontsource](https://github.com/fontsource/fontsource)
