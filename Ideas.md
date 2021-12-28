@@ -1,5 +1,12 @@
 # Graphics
 
+## Inspiration
+
+- [designspiration.com](https://www.designspiration.com/)
+- [Illustration Inspiration (Pinterest)](https://www.pinterest.com/positivepresent/illustration-inspiration/)
+
+## To Do
+
 - Building Blocks
 
 # Software
