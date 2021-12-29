@@ -4,6 +4,7 @@
 
 - [designspiration.com](https://www.designspiration.com/)
 - [Illustration Inspiration (Pinterest)](https://www.pinterest.com/positivepresent/illustration-inspiration/)
+- [The Daily Logo Challenge](https://dailylogochallenge.com/)
 
 ## To Do
 
