@@ -191,4 +191,32 @@
 
 ![TheAnatomyofTypography-Poster-01](https://user-images.githubusercontent.com/3475947/148657171-002739a8-7c1b-465e-9b13-eff59e97a86e.jpg)
 
-## Serif Fonts
+## Serif Typefaces
+
+- keep a handful of common fonts for projects
+- Didot, Baskerville, Garamond
+
+### Categories 
+
+- Old Style
+  - easy-to-read in printed form (books, newspapers, etc.)
+  - not a large difference in contrast between the thickness of lines or strokes
+  - examples: Garamond, Berkeley, Minion, Palatino
+- Transitional
+  - mid-18th century
+  - more dramatic contrast and thickness of lines
+  - tend to have less harsh endings, ball terminals
+  - examples: Times New Roman
+- Didone/Modern 
+  - even more contrast between the thickness and thinness of lines
+    - because of this dramatic contrast, you can put more kerning
+  - highly stylized; commonly found in high-end fashion brands
+  - good for high-end clients or dramatic poster headlines with simple, solid backgrounds
+  - examples: Didot (Vogue, CBS), Bodoni
+- Slab Serif
+  - designed to demand one's attention in poster designs
+  - thick, bold lines with little contrast
+  - examples: Rockwell, Archer, Archer Pro
+
+## Sans-Serif Typefaces
+
