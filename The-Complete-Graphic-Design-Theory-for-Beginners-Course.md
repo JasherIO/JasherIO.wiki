@@ -292,3 +292,28 @@
 - right
   - can be difficult to use if you read left-to-right
   - to balance a design
+
+## Type Hierarchy
+
+- design elements ordered by their importance (top to bottom)
+- Headline
+  - usually the most important thing in the design
+  - bigger, stronger typeface, or a different color
+- Subtitle
+  - not needed for all designs
+  - helps breakup large body of information 
+- Body Copy
+  - smallest text size
+  - short, enticing for those who want to read more
+- Call-to-Action
+  - call the viewer to some kind of action
+  - bold or different color
+  - smaller than the headline so it doesn't compete, but larger than the subtitle
+- inspiration: magazines
+- KISS: keep it simple stupid
+  - cut copy and text down
+  - combine sentences
+  - one call-to-action
+  - speak with illustrations or photos instead of type
+  - make it easier to digest the most important information first
+
