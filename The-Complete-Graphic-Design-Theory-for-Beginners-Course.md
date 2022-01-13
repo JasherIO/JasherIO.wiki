@@ -1,4 +1,4 @@
-[URL](https://www.udemy.com/course/graphic-design-theory-for-beginners-course/)
+[Course URL (Udemy)](https://www.udemy.com/course/graphic-design-theory-for-beginners-course/)
 
 # Color Theory
 
