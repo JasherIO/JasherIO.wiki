@@ -209,7 +209,7 @@
   - examples: Times New Roman
 - Didone/Modern 
   - even more contrast between the thickness and thinness of lines
-    - because of this dramatic contrast, you can put more kerning
+    - because of this dramatic contrast, you can put more spacing
   - highly stylized; commonly found in high-end fashion brands
   - good for high-end clients or dramatic poster headlines with simple, solid backgrounds
   - examples: Didot (Vogue, CBS), Bodoni
@@ -222,3 +222,73 @@
 
 ## Sans-Serif Typefaces
 
+- tend to have a modern, clean, sleek appearance
+- can lack the subtle elegance or charm needed in a design
+- convey modernism and minimalism 
+- originated much later than serif fonts; computer screens needed a cleaner font
+- big, bold headlines
+- small body copy, in large blocks of text can get lost
+- great for websites and digital content
+- good for large blocks of text in printed content
+- Helvetica: works well with tight spacing
+- most sans-serifs work well with tight spacing in lowercase letters
+- Futura: geometric (Google)
+- Future Demi Bold
+- Avant Garde Gothic (Adidas)
+
+## Kerning and Spacing
+
+### Font Weights
+
+- typefaces have varying numbers of font weights
+- large number of choices: Raleway, Gill Sans
+- emphasize the appearance of a font by making it bold or light
+- bold
+  - strong, high impact, grab attention
+  - convey a sense of yelling / talking in louder voice
+  - highlight what is most important
+  - call-to-action
+- light
+  - streamlined, modern
+  - highlight by being soft and subtle
+  - do not make too thin, as it affects readability
+- regular
+  - body copy
+
+### Spacing
+
+- how type is perceived
+- tone of the design
+
+### Kerning
+
+- spacing between characters
+- wide
+  - elevate the type
+  - elegant, high-end
+  - longer phrases are overwhelming
+  - lowercase almost never works well
+  - uppercase
+- tight
+  - urgency
+  - can make a strong type seem cohesive and connected
+
+### Leading
+
+- spacing between lines
+- wide
+  - can help fill design
+- tight
+  - can help a block of text feel "together"
+  - can read as one unit
+  - short blocks of text
+
+### Alignment
+
+- left
+  - longer text feels stable and grounded
+- center
+  - shorter lines and phrases can be powerful
+- right
+  - can be difficult to use if you read left-to-right
+  - to balance a design
