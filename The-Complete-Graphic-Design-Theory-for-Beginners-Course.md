@@ -218,5 +218,7 @@
   - thick, bold lines with little contrast
   - examples: Rockwell, Archer, Archer Pro
 
+![Font Styles Guide](https://imgur.com/kdHS32e)
+
 ## Sans-Serif Typefaces
 
