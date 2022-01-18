@@ -41,6 +41,10 @@
 
 # Utilities
 
+## Git
+
+- [Removing sensitive data from a repository](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository)
+
 ## Styling
 
 - [Fontsource](https://github.com/fontsource/fontsource)
