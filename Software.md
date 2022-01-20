@@ -2,6 +2,10 @@
 
 - [NodeCG](https://github.com/nodecg/nodecg)
 
+# Cloudfare Workers
+
+- [Deploy to Cloudflare Workers with Wrangler](https://github.com/marketplace/actions/deploy-to-cloudflare-workers-with-wrangler)
+
 # Kindle Notes
 
 - [clippings.io](https://www.clippings.io/)
@@ -44,6 +48,10 @@
 ## Git
 
 - [Removing sensitive data from a repository](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository)
+
+## Node
+
+- [Volta: Javascript Tool Manager](https://volta.sh/)
 
 ## Styling
 
