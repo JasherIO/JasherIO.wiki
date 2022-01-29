@@ -19,6 +19,10 @@
 
 - [Pi-hole](https://github.com/pi-hole/pi-hole)
 
+# RSS
+
+- [About Feeds](https://aboutfeeds.com/)
+
 # To Learn
 
 ## HTML Over-the-Wire
