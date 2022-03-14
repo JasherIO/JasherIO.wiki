@@ -17,7 +17,9 @@
 
 # Raspberry Pi
 
+- [How to Setup Fail2ban on the Raspberry Pi](https://pimylifeup.com/raspberry-pi-fail2ban/)
 - [Pi-hole](https://github.com/pi-hole/pi-hole)
+- [Raspberry Pi Port Forwarding & Dynamic DNS](https://pimylifeup.com/raspberry-pi-port-forwarding/)
 
 # RSS
 
